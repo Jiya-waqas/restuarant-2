@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>restaurant2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Times New Roman', Times, serif;
+            }
+        
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 100vh;
+                background: linear-gradient(#f09410 , #bc430d);
+                padding: 20px;
+            }
+        
+            .social-container {
+                background-color: rgba();
+                border-radius: 20px;
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+                padding: 40px;
+                text-align: center;
+                max-width: 600px;
+                width: 100%;
+                backdrop-filter: blur(10px);
+            }
+        
+            .social-title {
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: #fcf8f8;
+                margin-bottom: 10px;
+            }
+        
+            .social-subtitle {
+                font-size: 1.2rem;
+                color: #241705;
+                margin-bottom: 30px;
+                font-weight: 400;
+            }
+        
+            .social-icons {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 25px;
+                margin-top: 20px;
+            }
+        
+            .social-item {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                transition: transform 0.3s ease;
+            }
+        
+            .social-item:hover {
+                transform: translateY(-5px);
+            }
+        
+            .social-icon {
+                width: 70px;
+                height: 70px;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: rgb(255, 255, 255);
+                font-size: 1.8rem;
+                margin-bottom: 10px;
+                box-shadow: 0 5px 15px rgba(207, 146, 146, 0.1);
+                transition: all 0.3s ease;
+            }
+        
+            .social-icon:hover {
+                transform: scale(1.1);
+                box-shadow: 0 8px 20px rgba(168, 132, 132, 0.15);
+            }
+        
+            .social-name {
+                font-size: 0.9rem;
+                color: #c8b3f6;
+                font-weight: 500;
+            }
+        
+            .linkedin {
+                background: linear-gradient(135deg, #9ebaf3)
+            }
+        
+            .youtube {
+                background: linear-gradient(#9a0002);
+            }
+        
+            .email {
+                background: linear-gradient(135deg, #eb4174);
+            }
+        </style>
+
+</head>
+
+<body style="background-color: bisque; ">
+    <h1 class="lead text-secondary">Restaurant</h1>
+    <P>Our restaurant is best restaurant pasta lovers. It is a dream come true where you can enjoy you favourite type of
+        pasta just the way you like. There are more of these amazing pasta available at our restaurant but thats it for
+        now</P>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFP7YpEQQNtla-G5yTv3Zt7QdD1OiOrp9hBQ&s"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Alfredo pasta</h5>
+                    <p class="card-text">Fettuccine Alfredo is a pasta dish consisting of fettuccine tossed with butter
+                        and Parmesan cheese which melt and
+                        emulsify to form a rich cheese sauce coating the pasta. Originating in Rome in the early 20th
+                        century, the recipe is now
+                        popular in the United States and other countries.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://kolbykash.com/wp-content/uploads/2023/11/Mac-and-cheese-photo.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mac N Cheese</h5>
+                    <p class="card-text">Macaroni and cheese is a pasta dish of macaroni covered in cheese sauce, most
+                        commonly cheddar sauce. Its origins trace
+                        back to cheese and pasta casseroles in medieval Italy and medieval England.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://veganwithgusto.com/wp-content/uploads/2021/05/spicy-spaghetti-arrabbiata.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Spaghetti</h5>
+                    <p class="card-text">Spaghetti is a long, thin, solid, cylindrical pasta. It is a staple food of
+                        traditional Italian cuisine. Like other
+                        pasta, spaghetti is made of milled wheat, water, and sometimes enriched with vitamins and
+                        minerals. Italian spaghetti is
+                        typically made from durum-wheat semolina.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<body>
+    <div class="social-container">
+        <h1 class="social-title">Social Media</h1>
+        <p class="social-subtitle">Let's be friends and check on the latest updates on our socials</p>
+
+        <div class="social-icons">
+            <div class="social-item">
+                <a href="#" class="social-icon linkedin">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <span class="social-name">LinkedIn</span>
+            </div>
+
+            
+
+            <div class="social-item">
+                <a href="#" class="social-icon youtube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <span class="social-name">YouTube</span>
+            </div>
+
+            <div class="social-item">
+                <a href="#" class="social-icon email">
+                    <i class="far fa-envelope"></i>
+                </a>
+                <span class="social-name">Email</span>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+
+</html>
